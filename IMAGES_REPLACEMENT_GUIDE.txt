@@ -1,0 +1,353 @@
+📸 GUÍA RÁPIDA DE REEMPLAZO DE IMÁGENES
+═══════════════════════════════════════════════════════════════
+
+Esta guía te muestra EXACTAMENTE dónde está cada imagen y cómo reemplazarla.
+
+═══════════════════════════════════════════════════════════════
+📄 INDEX.HTML - 6 IMÁGENES A REEMPLAZAR
+═══════════════════════════════════════════════════════════════
+
+✏️ CAMBIO #1 - Logo Header
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Línea: ~137
+Carpeta: assets/images/logo/
+Archivo: vortex-logo-header.png
+
+BUSCAR:
+    src="https://lh3.googleusercontent.com/aida/ADBb0uj9N4vQPooU8...
+
+REEMPLAZAR POR:
+    src="./assets/images/logo/vortex-logo-header.png"
+
+CONTEXTO HTML:
+    <img alt="Vortex Logo" class="h-10 w-10 object-contain" 
+         src="./assets/images/logo/vortex-logo-header.png">
+
+
+✏️ CAMBIO #2 - Hero Background
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Línea: ~165
+Carpeta: assets/images/hero/
+Archivo: home-hero-background.jpg
+
+BUSCAR:
+    style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAlMF9jMEd7omZBNdLl9z0c0EbKqMx20eXEwToQmYpLmc3VK4MSW_jX..."
+
+REEMPLAZAR POR:
+    style="background-image: url('./assets/images/hero/home-hero-background.jpg')"
+
+CONTEXTO HTML:
+    <div class="relative w-full h-[850px] rounded-lg overflow-hidden"
+         style="background-image: url('./assets/images/hero/home-hero-background.jpg');">
+        <!-- contenido -->
+    </div>
+
+
+✏️ CAMBIO #3 - Feature Grid #1 (Infraestructura)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Línea: ~277
+Carpeta: assets/images/hero/
+Archivo: feature-invisible-infrastructure.jpg
+
+BUSCAR:
+    src="https://lh3.googleusercontent.com/aida-public/AB6AXuC078s8oe8zBYokcstpd5HCL7qj48WYAYAH0JLKdOls4FHRykQEgzzc..."
+
+REEMPLAZAR POR:
+    src="./assets/images/hero/feature-invisible-infrastructure.jpg"
+
+CONTEXTO HTML:
+    <img alt="Infraestructura Invisible" 
+         class="w-full h-full object-cover" 
+         src="./assets/images/hero/feature-invisible-infrastructure.jpg">
+
+
+✏️ CAMBIO #4 - Feature Grid #2 (Ecosistema)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Línea: ~301
+Carpeta: assets/images/hero/
+Archivo: feature-smart-ecosystem.jpg
+
+BUSCAR:
+    src="https://lh3.googleusercontent.com/aida-public/AB6AXuCfY2_KsqnfHE3Pk4Q6_grS6PV_uwA_pX4GLRX5qRdn0VsCMPzeQMLynMWM..."
+
+REEMPLAZAR POR:
+    src="./assets/images/hero/feature-smart-ecosystem.jpg"
+
+
+✏️ CAMBIO #5 - Feature Grid #3 (Panel de Control)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Línea: ~359
+Carpeta: assets/images/hero/
+Archivo: feature-control-panel.jpg
+
+BUSCAR:
+    src="https://lh3.googleusercontent.com/aida-public/AB6AXuB61QAJyJevDrRSVbBT88TJ4HFHmOc5ITJRwEzQrbGhSq1Bfq5wjxBMj..."
+
+REEMPLAZAR POR:
+    src="./assets/images/hero/feature-control-panel.jpg"
+
+
+✏️ CAMBIO #6 - Logo Footer
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Línea: ~454
+Carpeta: assets/images/logo/
+Archivo: vortex-logo-footer-small.png
+
+BUSCAR:
+    src="https://lh3.googleusercontent.com/aida/ADBb0uj9N4vQPooU8MMWsXDcJGBnSK3gdqC9y05P6QHYuXlRKie4sFYk5YFxW0Q8..."
+
+REEMPLAZAR POR:
+    src="./assets/images/logo/vortex-logo-footer-small.png"
+
+CONTEXTO HTML:
+    <img alt="Vortex Logo Small" class="h-8 w-8" 
+         src="./assets/images/logo/vortex-logo-footer-small.png">
+
+
+═══════════════════════════════════════════════════════════════
+📄 CONTACT.HTML - 2 IMÁGENES A REEMPLAZAR
+═══════════════════════════════════════════════════════════════
+
+✏️ CAMBIO #1 - Logo Header
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Línea: ~105
+Carpeta: assets/images/logo/
+Archivo: vortex-logo-header.png
+
+REEMPLAZAR POR:
+    src="./assets/images/logo/vortex-logo-header.png"
+
+
+✏️ CAMBIO #2 - Contact Background
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Línea: ~135
+Carpeta: assets/images/contact/
+Archivo: contact-background.jpg
+
+BUSCAR:
+    style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBEU6rOADZMCkVyU-DIFB07hcuQaqGiNTp-UmqlfMDDfJ7hajGXUtlLoKYPfw0R2DoULwfsqdRw56OlO..."
+
+REEMPLAZAR POR:
+    style="background-image: url('./assets/images/contact/contact-background.jpg')"
+
+
+═══════════════════════════════════════════════════════════════
+📄 SERVICES.HTML - 5 IMÁGENES A REEMPLAZAR
+═══════════════════════════════════════════════════════════════
+
+✏️ CAMBIO #1 - Logo Header
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Línea: ~91
+Carpeta: assets/images/logo/
+Archivo: vortex-logo-header.png
+
+REEMPLAZAR POR:
+    src="./assets/images/logo/vortex-logo-header.png"
+
+
+✏️ CAMBIO #2 - Servicio 1: Instalaciones Eléctricas
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Línea: ~129
+Carpeta: assets/images/services/
+Archivo: 01-electrical-installations.jpg
+
+BUSCAR:
+    src="https://lh3.googleusercontent.com/aida-public/AB6AXuAx6wb21tEP_ReZJ42kky5s6c2F6Bu55U8JeIgz9-8tCz_4v1..."
+
+REEMPLAZAR POR:
+    src="./assets/images/services/01-electrical-installations.jpg"
+
+
+✏️ CAMBIO #3 - Servicio 2: Mantención y Reparación
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Línea: ~146
+Carpeta: assets/images/services/
+Archivo: 02-maintenance-repair.jpg
+
+REEMPLAZAR POR:
+    src="./assets/images/services/02-maintenance-repair.jpg"
+
+
+✏️ CAMBIO #4 - Servicio 3: Normalización y Certificación
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Línea: ~163
+Carpeta: assets/images/services/
+Archivo: 03-normalization.jpg
+
+REEMPLAZAR POR:
+    src="./assets/images/services/03-normalization.jpg"
+
+
+✏️ CAMBIO #5 - Servicio 4: Proyectos Eléctricos
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Línea: ~180
+Carpeta: assets/images/services/
+Archivo: 04-electrical-projects.jpg
+
+REEMPLAZAR POR:
+    src="./assets/images/services/04-electrical-projects.jpg"
+
+
+═══════════════════════════════════════════════════════════════
+📄 ABOUT.HTML - 11 IMÁGENES A REEMPLAZAR
+═══════════════════════════════════════════════════════════════
+
+✏️ CAMBIO #1 - Logo Header
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Línea: ~100
+Carpeta: assets/images/logo/
+Archivo: vortex-logo-header.png
+
+REEMPLAZAR POR:
+    src="./assets/images/logo/vortex-logo-header.png"
+
+
+✏️ CAMBIO #2 - Hero Section Image
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Línea: ~165
+Carpeta: assets/images/hero/
+Archivo: about-hero-modern-home.jpg
+
+BUSCAR:
+    src="https://lh3.googleusercontent.com/aida-public/AB6AXuCdWYzTWVvRe-9na5AOoljybcEgiAp7YML-W9IdHWfBgpWNXWbz58hP..."
+
+REEMPLAZAR POR:
+    src="./assets/images/hero/about-hero-modern-home.jpg"
+
+
+✏️ CAMBIO #3 - Vision Section Image
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Línea: ~226
+Carpeta: assets/images/hero/
+Archivo: vision-future-home.jpg
+
+BUSCAR:
+    src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3hWzwVfHwOcKBf7PKbLwpguud5AwlV0YP_mYTJyKekLPfZyHFxK5B0utu..."
+
+REEMPLAZAR POR:
+    src="./assets/images/hero/vision-future-home.jpg"
+
+
+✏️ CAMBIO #4 - Team Member 1: Sebastian Ferrada
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Línea: ~250
+Carpeta: assets/images/team/
+Archivo: 01-sebastian-ferrada.jpg
+
+BUSCAR:
+    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDPaqtRJE0zlhdI1qqx_nDvj4DbI1cHiOKJC_Jr1mSOaLBqhqf278z-tWE8..."
+
+REEMPLAZAR POR:
+    src="./assets/images/team/01-sebastian-ferrada.jpg"
+
+
+✏️ CAMBIO #5 - Team Member 2: Damian Nuñez
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Línea: ~266
+Carpeta: assets/images/team/
+Archivo: 02-damian-nunez.jpg
+
+BUSCAR:
+    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCL7JO41AVZtp8Jp8AyMVoH0rY3YG1bPme3miT4Gxhjw6fyEwREGtLjRc0BY..."
+
+REEMPLAZAR POR:
+    src="./assets/images/team/02-damian-nunez.jpg"
+
+
+✏️ CAMBIO #6 - Team Member 3: Patsy Zuñiga
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Línea: ~282
+Carpeta: assets/images/team/
+Archivo: 03-patsy-zuniga.jpg
+
+BUSCAR:
+    src="https://lh3.googleusercontent.com/aida-public/AB6AXuBNDbrk0gfVEU5E9VVn6ks1DWyYCcGdo9OTRQBV2Pg-wRaxBJTs_ohcO5tWj..."
+
+REEMPLAZAR POR:
+    src="./assets/images/team/03-patsy-zuniga.jpg"
+
+
+✏️ CAMBIO #7 - Team Member 4: Consultor Senior
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Línea: ~298
+Carpeta: assets/images/team/
+Archivo: 04-consultant-senior.jpg
+
+BUSCAR:
+    src="https://lh3.googleusercontent.com/aida-public/AB6AXuChJ3EBAt5uOtTjkXJRI9cEOPxaEvvwA8d-jmxwkjgnRgtBHxcQbay-zdXBydy..."
+
+REEMPLAZAR POR:
+    src="./assets/images/team/04-consultant-senior.jpg"
+
+
+✏️ CAMBIO #8 - Logo Footer
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Línea: ~346
+Carpeta: assets/images/logo/
+Archivo: vortex-logo-footer-grayscale.png
+
+BUSCAR:
+    src="https://lh3.googleusercontent.com/aida/ADBb0uj9N4vQPooU8MMWsXDcJGBnSK3gdqC9y05P6QHYuXlRKie4sFYk5YFxW0Q8..."
+
+REEMPLAZAR POR:
+    src="./assets/images/logo/vortex-logo-footer-grayscale.png"
+
+
+═══════════════════════════════════════════════════════════════
+📊 RESUMEN DE CAMBIOS POR PÁGINA
+═══════════════════════════════════════════════════════════════
+
+index.html:     6 cambios (1 logo + 1 hero + 3 features + 1 footer)
+contact.html:   2 cambios (1 logo + 1 background)
+services.html:  5 cambios (1 logo + 4 servicios)
+about.html:    11 cambios (2 logos + 1 hero + 1 vision + 4 team + 1 footer)
+
+TOTAL:         24 cambios de URLs
+
+
+═══════════════════════════════════════════════════════════════
+📝 CHECKLIST DE REEMPLAZO
+═══════════════════════════════════════════════════════════════
+
+INDEX.HTML
+□ Cambio #1: Logo Header               → assets/images/logo/vortex-logo-header.png
+□ Cambio #2: Hero Background           → assets/images/hero/home-hero-background.jpg
+□ Cambio #3: Feature Infraestructura   → assets/images/hero/feature-invisible-infrastructure.jpg
+□ Cambio #4: Feature Ecosistema        → assets/images/hero/feature-smart-ecosystem.jpg
+□ Cambio #5: Feature Panel             → assets/images/hero/feature-control-panel.jpg
+□ Cambio #6: Logo Footer               → assets/images/logo/vortex-logo-footer-small.png
+
+CONTACT.HTML
+□ Cambio #1: Logo Header               → assets/images/logo/vortex-logo-header.png
+□ Cambio #2: Contact Background        → assets/images/contact/contact-background.jpg
+
+SERVICES.HTML
+□ Cambio #1: Logo Header               → assets/images/logo/vortex-logo-header.png
+□ Cambio #2: Servicio 1                → assets/images/services/01-electrical-installations.jpg
+□ Cambio #3: Servicio 2                → assets/images/services/02-maintenance-repair.jpg
+□ Cambio #4: Servicio 3                → assets/images/services/03-normalization.jpg
+□ Cambio #5: Servicio 4                → assets/images/services/04-electrical-projects.jpg
+
+ABOUT.HTML
+□ Cambio #1: Logo Header               → assets/images/logo/vortex-logo-header.png
+□ Cambio #2: Hero Section              → assets/images/hero/about-hero-modern-home.jpg
+□ Cambio #3: Vision Section            → assets/images/hero/vision-future-home.jpg
+□ Cambio #4: Team 1 - Sebastian        → assets/images/team/01-sebastian-ferrada.jpg
+□ Cambio #5: Team 2 - Damian           → assets/images/team/02-damian-nunez.jpg
+□ Cambio #6: Team 3 - Patsy            → assets/images/team/03-patsy-zuniga.jpg
+□ Cambio #7: Team 4 - Consultor        → assets/images/team/04-consultant-senior.jpg
+□ Cambio #8: Logo Footer               → assets/images/logo/vortex-logo-footer-grayscale.png
+
+
+═══════════════════════════════════════════════════════════════
+🎯 PASOS FINALES
+═══════════════════════════════════════════════════════════════
+
+1. Descargar cada imagen desde Google Drive según el mapeo
+2. Renombrar con el nombre sugerido
+3. Guardar en la carpeta correspondiente (logo/, hero/, services/, team/, contact/)
+4. Usar Find & Replace en tu editor para cambiar las URLs (buscar y reemplazar)
+5. Verificar que todas las imágenes cargan correctamente en el navegador
+6. Optimizar imágenes si es necesario (reducir tamaño, comprimir)
+
+═══════════════════════════════════════════════════════════════

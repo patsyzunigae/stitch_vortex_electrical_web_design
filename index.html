@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html class="dark" lang="es">
+<head>
+    <!-- ============================================
+         META INFORMATION & DOCUMENT SETUP
+         ============================================ -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="VORTEX - Maestría eléctrica residencial de alto rendimiento. Soluciones integrales de domótica, seguridad y eficiencia energética.">
+    <meta name="keywords" content="instalaciones eléctricas, domótica, smart home, seguridad, energía, residencial">
+    <meta name="theme-color" content="#08132a">
+    
+    <title>VORTEX | Maestría Eléctrica Residencial de Alto Rendimiento</title>
+
+    <!-- ============================================
+         EXTERNAL STYLESHEETS & FONTS
+         ============================================ -->
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <!-- Material Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+    <!-- Global CSS -->
+    <link href="./assets/css/global.css" rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+    <!-- ============================================
+         TAILWIND CONFIGURATION
+         ============================================ -->
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary": "#b9c7e4",
+                        "on-primary": "#233148",
+                        "primary-container": "#0a192f",
+                        "on-primary-container": "#74829d",
+                        "secondary": "#f48c06",
+                        "on-secondary": "#ffffff",
+                        "secondary-container": "#a3910d",
+                        "on-secondary-container": "#302a00",
+                        "tertiary": "#b6c6ed",
+                        "on-tertiary": "#20304f",
+                        "surface": "#08132a",
+                        "surface-container-low": "#101b33",
+                        "surface-container": "#151f37",
+                        "surface-container-high": "#1f2942",
+                        "surface-container-highest": "#2a344d",
+                        "on-surface": "#d9e2ff",
+                        "on-surface-variant": "#c5c6cd",
+                        "background": "#08132a",
+                        "on-background": "#d9e2ff",
+                        "outline": "#8f9097",
+                        "outline-variant": "#44474d",
+                        "accent-yellow": "#dcc748",
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "unit": "8px",
+                        "section-gap": "120px",
+                        "margin-edge": "40px",
+                        "container-max": "1280px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "headline-md": ["Space Grotesk"],
+                        "headline-lg": ["Space Grotesk"],
+                        "headline-xl": ["Space Grotesk"],
+                        "label-md": ["Space Grotesk"],
+                        "label-sm": ["Space Grotesk"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", {"lineHeight": "1.6", "letterSpacing": "0em", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "letterSpacing": "0em", "fontWeight": "400"}],
+                        "headline-md": ["32px", {"lineHeight": "1.3", "letterSpacing": "0em", "fontWeight": "600"}],
+                        "headline-lg": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "headline-xl": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "label-md": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                        "label-sm": ["12px", {"lineHeight": "1.2", "letterSpacing": "0.1em", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+
+    <!-- ============================================
+         PAGE-SPECIFIC STYLES
+         ============================================ -->
+    <style>
+        body {
+            background-color: #08132a;
+            color: #d9e2ff;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .glass-panel {
+            background: rgba(17, 34, 64, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(35, 53, 84, 0.5);
+        }
+
+        .energy-glow:hover {
+            box-shadow: 0 0 25px -5px rgba(244, 140, 6, 0.3);
+        }
+
+        .circuit-pattern {
+            background-image: radial-gradient(#233554 0.5px, transparent 0.5px);
+            background-size: 24px 24px;
+        }
+
+        .text-gradient-orange {
+            background: linear-gradient(135deg, #f48c06 0%, #ffb703 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+
+<body class="font-body-md text-body-md overflow-x-hidden">
+
+    <!-- ============================================
+         TOP NAVIGATION BAR
+         ============================================ -->
+    <nav class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-md border-b border-outline-variant/30 shadow-sm">
+        <div class="flex items-center justify-between px-margin-edge py-unit h-20 max-w-container-max mx-auto">
+            <!-- Logo & Brand -->
+            <div class="flex items-center gap-2">
+                <img alt="Vortex Logo" class="h-10 w-10 object-contain" src="./assets/images/logo/vortex-logo-header.png">
+                <span class="font-headline-md text-headline-md font-bold tracking-tighter text-on-surface">VORTEX</span>
+            </div>
+
+            <!-- Navigation Links (Desktop) -->
+            <div class="hidden md:flex gap-8">
+                <a class="font-label-md text-label-md text-secondary font-bold border-b-2 border-secondary pb-1" href="./index.html">Inicio</a>
+                <a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors" href="./services.html">Servicios</a>
+                <a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors" href="./about.html">Nosotros</a>
+                <a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors" href="./contact.html">Contacto</a>
+            </div>
+
+            <!-- CTA Button -->
+            <button class="bg-secondary text-on-secondary px-6 py-2 font-label-md text-label-md active:scale-95 transition-all duration-300 hover:brightness-110 font-bold">
+                Solicitar Presupuesto
+            </button>
+        </div>
+    </nav>
+
+    <main class="pt-20">
+        <!-- ============================================
+             HERO SECTION
+             ============================================ -->
+        <section class="relative h-[850px] flex items-center overflow-hidden">
+            <!-- Background Image with Gradient Overlay -->
+            <div class="absolute inset-0 z-0">
+                <img class="w-full h-full object-cover brightness-[0.4]" 
+                     alt="Luxurious modern smart home living room" 
+                     src="./assets/images/backgrounds/hero-background.jpg">
+                <div class="absolute inset-0 bg-gradient-to-r from-background via-background/60 to-transparent"></div>
+            </div>
+
+            <!-- Hero Content -->
+            <div class="relative z-10 px-margin-edge max-w-container-max mx-auto w-full">
+                <div class="max-w-2xl">
+                    <!-- Badge -->
+                    <span class="inline-block px-3 py-1 bg-secondary/10 border border-secondary text-secondary font-label-md text-label-sm mb-6">
+                        LUXURY RESIDENTIAL ENGINEERING
+                    </span>
+
+                    <!-- Main Heading -->
+                    <h1 class="font-headline-xl text-headline-xl text-on-surface mb-6 uppercase tracking-tight">
+                        Entregando&nbsp;<span class="text-gradient-orange">Energía Inteligente</span>
+                    </h1>
+
+                    <!-- Description -->
+                    <p class="font-body-lg text-body-lg text-on-surface-variant mb-10 max-w-lg">
+                        Fusionamos eléctricidad y automatización con seguridad y vanguardia para elevar la infraestructura de su residencia a niveles de rendimiento y confort sin precedentes.
+                    </p>
+
+                    <!-- CTA Buttons -->
+                    <div class="flex gap-4">
+                        <a href="./services.html" class="bg-secondary text-on-secondary px-8 py-4 font-label-md text-label-md hover:brightness-110 transition-all active:scale-95 font-bold inline-block">
+                            VER SOLUCIONES SMART
+                        </a>
+                        <button class="border border-outline-variant text-on-surface px-8 py-4 font-label-md text-label-md hover:bg-surface-variant transition-all active:scale-95">
+                            NUESTROS PROYECTOS
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================
+             STATS SECTION
+             ============================================ -->
+        <section class="py-12 bg-surface-container border-y border-outline-variant/20">
+            <div class="max-w-container-max mx-auto px-margin-edge grid grid-cols-2 md:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <div class="font-headline-md text-headline-md text-secondary">350+</div>
+                    <div class="font-label-sm text-label-sm uppercase tracking-widest text-on-surface-variant">HOGARES INTELIGENTES</div>
+                </div>
+                <div class="text-center">
+                    <div class="font-headline-md text-headline-md text-secondary">15+</div>
+                    <div class="font-label-sm text-label-sm uppercase tracking-widest text-on-surface-variant">AÑOS DE MAESTRÍA</div>
+                </div>
+                <div class="text-center">
+                    <div class="font-headline-md text-headline-md text-accent-yellow">0</div>
+                    <div class="font-label-sm text-label-sm uppercase tracking-widest text-on-surface-variant">FALLOS EN SISTEMA</div>
+                </div>
+                <div class="text-center">
+                    <div class="font-headline-md text-headline-md text-secondary">100%</div>
+                    <div class="font-label-sm text-label-sm uppercase tracking-widest text-on-surface-variant">CERTIFICACIÓN PREMIUM</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================
+             FEATURES GRID (BENTO LAYOUT)
+             ============================================ -->
+        <section class="py-section-gap px-margin-edge max-w-container-max mx-auto">
+            <div class="mb-16">
+                <h2 class="font-headline-lg text-headline-lg text-on-surface mb-4">Ingeniería de Lujo</h2>
+                <div class="h-1 w-24 bg-secondary"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+                <!-- Feature 1: Main Card -->
+                <div class="md:col-span-8 glass-panel p-10 flex flex-col justify-between energy-glow transition-all">
+                    <div>
+                        <span class="material-symbols-outlined text-secondary text-4xl mb-6">home_smart_trademarks</span>
+                        <h3 class="font-headline-md text-headline-md text-on-surface mb-4">Ecosistemas Domóticos</h3>
+                        <p class="font-body-md text-on-surface-variant max-w-md">
+                            Diseñamos infraestructuras invisibles que responden a sus necesidades. Control total de iluminación, clima y seguridad desde interfaces elegantes y minimalistas.
+                        </p>
+                    </div>
+                    <div class="mt-8">
+                        <div class="flex justify-between items-end mb-2">
+                            <span class="font-label-sm text-label-sm text-on-surface-variant">INTEGRACIÓN DE SISTEMAS</span>
+                            <span class="font-label-md text-label-md text-secondary">99.9%</span>
+                        </div>
+                        <div class="h-1 bg-surface-container-highest w-full overflow-hidden">
+                            <div class="h-full bg-secondary w-[99.9%]"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Feature 2: Secondary Card -->
+                <div class="md:col-span-4 bg-surface-container-high p-8 flex flex-col justify-center border border-outline-variant/30">
+                    <span class="material-symbols-outlined text-accent-yellow text-4xl mb-6">settings_input_component</span>
+                    <h3 class="font-headline-md text-headline-md text-on-surface mb-2">Paneles de Diseño</h3>
+                    <p class="font-body-md text-on-surface-variant">
+                        Cuadros eléctricos de alta gama donde la organización técnica se convierte en una obra de arte industrial.
+                    </p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="md:col-span-4 glass-panel p-8 energy-glow transition-all">
+                    <span class="material-symbols-outlined text-secondary text-4xl mb-6">ev_station</span>
+                    <h3 class="font-headline-md text-headline-md text-on-surface mb-2">Movilidad Eléctrica</h3>
+                    <p class="font-body-md text-on-surface-variant">
+                        Carga ultra-rápida integrada para vehículos de lujo, optimizando el consumo del hogar.
+                    </p>
+                </div>
+
+                <!-- Feature 4: Large Card with Image -->
+                <div class="md:col-span-8 bg-primary-container p-8 flex items-center gap-8 border border-outline-variant/30 overflow-hidden">
+                    <div class="hidden sm:block shrink-0">
+                        <img class="w-48 h-40 object-cover rounded-sm border border-secondary/20" 
+                             alt="State-of-the-art residential electrical panel" 
+                             src="https://lh3.googleusercontent.com/aida-public/AB6AXuC078s8oe8zBYokcstpd5HCL7qj48WYAYAH0JLKdOls4FHRykQEgzzcMHmuzbk_nXS7hUh2dpPx0Xvoyl5SZjHHt6_zvzJ4GhlC_JWkpUI7cFPBAIZpMBE9C3rOAgehQpHYlq9-H-imMskJvz46axsUfLZnMrnGrMTaXQO78qhTkcJXlO__rtxYUX8r5coF6J2WOJGIRTpXaIKldnKBf1ORNAoWS74cxwfuxJ6P0rXjtYUAOtR_SsAkqKpkvNMTKRglpLmh_JRvmiU">
+                    </div>
+                    <div>
+                        <h3 class="font-headline-md text-headline-md text-on-surface mb-2">Monitoreo Energético Proactivo</h3>
+                        <p class="font-body-md text-on-surface-variant">
+                            Sistemas que analizan su consumo en tiempo real para optimizar la eficiencia y prevenir cualquier anomalía eléctrica.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================
+             SERVICES DETAILED SECTION
+             ============================================ -->
+        <section class="py-section-gap bg-surface-container-low overflow-hidden relative circuit-pattern">
+            <div class="max-w-container-max mx-auto px-margin-edge">
+                <!-- Infraestructura -->
+                <div class="flex flex-col md:flex-row gap-20 items-center mb-20">
+                    <div class="flex-1 order-2 md:order-1">
+                        <div class="relative">
+                            <div class="absolute -top-4 -left-4 w-24 h-24 border-t-2 border-l-2 border-secondary"></div>
+                            <img class="relative z-10 w-full shadow-2xl rounded-sm" 
+                                 alt="Modern architectural home exterior at night" 
+                                 src="https://lh3.googleusercontent.com/aida-public/AB6AXuCfY2_KsqnfHE3Pk4Q6_grS6PV_uwA_pX4GLRX5qRdn0VsCMPzeQMLynMWMGGeM94s1RNHD4HGD9-29KZJvIQYSR3i_os7VY9TTroQnI5syTkk4syIDFyY25ZC74cEc1VpoRBlMyPJBBGTmYhLLiA9I6FZZ4ls7lD5YYRKVtThWxBcoZxXZL3MFCQXrIaZJF-nrR1MqF33oR2k0jOON0Wm8OFLirveDazhxZ-EVso-XQecqFIk5vnrZH4z8Pc809w_s4c5TpvJS-18">
+                        </div>
+                    </div>
+
+                    <div class="flex-1 order-1 md:order-2">
+                        <span class="font-label-md text-label-sm text-secondary uppercase tracking-[0.2em] mb-4 block">RESIDENCIAL DE ALTO STANDING</span>
+                        <h2 class="font-headline-lg text-headline-lg text-on-surface mb-6">Infraestructura Invisible</h2>
+                        <p class="font-body-lg text-body-lg text-on-surface-variant mb-8">
+                            La excelencia eléctrica no se ve, se siente. Diseñamos sistemas robustos que soportan las demandas tecnológicas más exigentes de una vivienda moderna sin comprometer la estética.
+                        </p>
+                        <ul class="space-y-4 mb-10">
+                            <li class="flex items-center gap-3">
+                                <span class="material-symbols-outlined text-secondary text-xl">verified</span>
+                                <span class="font-body-md">Cableado Estructurado de Alta Velocidad</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <span class="material-symbols-outlined text-secondary text-xl">verified</span>
+                                <span class="font-body-md">Sistemas de Respaldo de Energía Tesla Powerwall</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <span class="material-symbols-outlined text-secondary text-xl">verified</span>
+                                <span class="font-body-md">Protección Avanzada contra Sobretensiones</span>
+                            </li>
+                        </ul>
+                        <a class="font-label-md text-label-md text-secondary border-b border-secondary pb-1 hover:text-on-surface hover:border-on-surface transition-all" href="./services.html">MÁS SOBRE INFRAESTRUCTURA</a>
+                    </div>
+                </div>
+
+                <!-- Domótica -->
+                <div class="flex flex-col md:flex-row gap-20 items-center">
+                    <div class="flex-1">
+                        <span class="font-label-md text-label-sm text-accent-yellow uppercase tracking-[0.2em] mb-4 block">DOMÓTICA & CONTROL</span>
+                        <h2 class="font-headline-lg text-headline-lg text-on-surface mb-6">Control Absoluto del Entorno</h2>
+                        <p class="font-body-lg text-body-lg text-on-surface-variant mb-8">
+                            Personalizamos la experiencia de su hogar mediante sistemas de control líderes como KNX, Control4 y Lutron. Escenas de iluminación, audio multi-habitación y gestión climática inteligente.
+                        </p>
+                        <ul class="space-y-4 mb-10">
+                            <li class="flex items-center gap-3">
+                                <span class="material-symbols-outlined text-accent-yellow text-xl">check_circle</span>
+                                <span class="font-body-md">Iluminación Circadiana y Escénica</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <span class="material-symbols-outlined text-accent-yellow text-xl">check_circle</span>
+                                <span class="font-body-md">Integración de Seguridad y CCTV IP</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <span class="material-symbols-outlined text-accent-yellow text-xl">check_circle</span>
+                                <span class="font-body-md">Interfaces Táctiles de Vidrio Personalizadas</span>
+                            </li>
+                        </ul>
+                        <a class="font-label-md text-label-md text-accent-yellow border-b border-accent-yellow pb-1 hover:text-on-surface hover:border-on-surface transition-all" href="./services.html">EXPLORAR SISTEMAS SMART</a>
+                    </div>
+
+                    <div class="flex-1">
+                        <div class="relative">
+                            <div class="absolute -bottom-4 -right-4 w-24 h-24 border-b-2 border-r-2 border-secondary"></div>
+                            <img class="relative z-10 w-full shadow-2xl rounded-sm" 
+                                 alt="Professional technician adjusting smart control panel" 
+                                 src="https://lh3.googleusercontent.com/aida-public/AB6AXuB61QAJyJevDrRSVbBT88TJ4HFHmOc5ITJRwEzQrbGhSq1Bfq5wjxBMj3XOcPw3u1U9nLGmDTmiJc32H2USRX4U3weFWSczdXjqMpalzC-NZjugPkBicoS8Y2N7csWjMfvlyloHXfeQtfKpUJ5CxF9hQ6a9b0F9Wp6ADgXV0e1sJLBP4ABp_BW-w8nZHyEXxXujczbWJCl3ZPeIO02B_grshw5Ri-nv8aj90ajUrdg07Ua-qFPqoSi4KmsV1By1vjuvtknhHH1nfek">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================
+             TESTIMONIALS SECTION
+             ============================================ -->
+        <section class="py-section-gap px-margin-edge max-w-container-max mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="font-headline-lg text-headline-lg text-on-surface">Testimonios de Excelencia</h2>
+                <p class="font-body-lg text-on-surface-variant">La satisfacción de nuestros clientes es nuestra mejor garantía.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+                <!-- Testimonial 1 -->
+                <div class="glass-panel p-8 relative">
+                    <div class="absolute -top-6 left-8 bg-secondary p-3">
+                        <span class="material-symbols-outlined text-on-secondary">format_quote</span>
+                    </div>
+                    <p class="font-body-md text-on-surface-variant italic mb-8 pt-4">
+                        "Vortex transformó nuestra residencia en una obra maestra tecnológica. La domótica es intuitiva y la fiabilidad eléctrica es absoluta."
+                    </p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-surface-container-highest flex items-center justify-center font-bold text-secondary">JS</div>
+                        <div>
+                            <p class="font-label-md text-label-md text-on-surface">Julian Sanz</p>
+                            <p class="font-label-sm text-label-sm text-on-surface-variant uppercase">Propietario, Villa Aurora</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="glass-panel p-8 relative">
+                    <div class="absolute -top-6 left-8 bg-secondary p-3">
+                        <span class="material-symbols-outlined text-on-secondary">format_quote</span>
+                    </div>
+                    <p class="font-body-md text-on-surface-variant italic mb-8 pt-4">
+                        "Como arquitecta, busco socios que entiendan la estética tanto como la técnica. Vortex nos apoyó y guió con este proyecto."
+                    </p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-surface-container-highest flex items-center justify-center font-bold text-secondary">ML</div>
+                        <div>
+                            <p class="font-label-md text-label-md text-on-surface">Marina Lopez</p>
+                            <p class="font-label-sm text-label-sm text-on-surface-variant uppercase">Directora, Studio HighEnd</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="glass-panel p-8 relative">
+                    <div class="absolute -top-6 left-8 bg-secondary p-3">
+                        <span class="material-symbols-outlined text-on-secondary">format_quote</span>
+                    </div>
+                    <p class="font-body-md text-on-surface-variant italic mb-8 pt-4">
+                        "Su sistema de gestión energética nos ha permitido reducir el consumo un 25% sin sacrificar ninguna comodidad en nuestro gimnasio."
+                    </p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-surface-container-highest flex items-center justify-center font-bold text-secondary">AC</div>
+                        <div>
+                            <p class="font-label-md text-label-md text-on-surface">Angelo Ciao</p>
+                            <p class="font-label-sm text-label-sm text-on-surface-variant uppercase">Propietario, gimnasio</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================
+             CTA SECTION
+             ============================================ -->
+        <section class="bg-secondary py-24 px-margin-edge text-center overflow-hidden relative">
+            <div class="absolute inset-0 opacity-10 circuit-pattern"></div>
+            <div class="relative z-10">
+                <h2 class="font-headline-lg text-headline-lg text-on-secondary mb-6 uppercase tracking-tight font-bold">¿Listo para Elevar su Estilo de Vida?</h2>
+                <p class="font-body-lg text-on-secondary/90 mb-10 max-w-2xl mx-auto">
+                    Contacte con nuestros consultores especialistas para un diseño personalizado de su ecosistema eléctrico y domótico.
+                </p>
+                <a href="./contact.html" class="inline-block bg-on-secondary text-secondary px-10 py-5 font-headline-md text-label-md hover:bg-on-secondary/90 transition-all active:scale-95 font-bold shadow-xl">
+                    AGENDAR CONSULTA TÉCNICA
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- ============================================
+         FOOTER
+         ============================================ -->
+    <footer class="w-full pt-section-gap pb-8 bg-surface-container-lowest border-t border-outline-variant/20">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-edge max-w-container-max mx-auto">
+            <!-- Column 1: Brand Info -->
+            <div class="flex flex-col gap-6">
+                <div class="flex items-center gap-2">
+                    <img alt="Vortex Logo Small" class="h-8 w-8" src="./assets/images/logo/vortex-logo-header.png">
+                    <span class="font-headline-md text-headline-md text-primary">VORTEX</span>
+                </div>
+                <p class="text-on-surface-variant font-body-md">Maestría eléctrica y automatización para residencias de lujo. Sin compromisos.</p>
+                <div class="flex gap-4">
+                    <span class="material-symbols-outlined text-secondary cursor-pointer hover:scale-110 transition-transform">bolt</span>
+                    <span class="material-symbols-outlined text-secondary cursor-pointer hover:scale-110 transition-transform">smart_toy</span>
+                    <span class="material-symbols-outlined text-secondary cursor-pointer hover:scale-110 transition-transform">auto_awesome</span>
+                </div>
+            </div>
+
+            <!-- Column 2: Services -->
+            <div class="flex flex-col gap-4">
+                <h4 class="font-label-md text-on-surface uppercase tracking-widest mb-4">Servicios</h4>
+                <a class="font-body-md text-on-surface-variant hover:text-secondary hover:translate-x-1 transition-transform duration-200" href="./services.html">Domótica Integral</a>
+                <a class="font-body-md text-on-surface-variant hover:text-secondary hover:translate-x-1 transition-transform duration-200" href="./services.html">Iluminación Smart</a>
+                <a class="font-body-md text-on-surface-variant hover:text-secondary hover:translate-x-1 transition-transform duration-200" href="./services.html">Energía Solar</a>
+                <a class="font-body-md text-on-surface-variant hover:text-secondary hover:translate-x-1 transition-transform duration-200" href="./services.html">Soporte 24/7</a>
+            </div>
+
+            <!-- Column 3: Company -->
+            <div class="flex flex-col gap-4">
+                <h4 class="font-label-md text-on-surface uppercase tracking-widest mb-4">Empresa</h4>
+                <a class="font-body-md text-on-surface-variant hover:text-secondary hover:translate-x-1 transition-transform duration-200" href="./about.html">Sobre Nosotros</a>
+                <a class="font-body-md text-on-surface-variant hover:text-secondary hover:translate-x-1 transition-transform duration-200" href="./services.html">Proyectos</a>
+                <a class="font-body-md text-on-surface-variant hover:text-secondary hover:translate-x-1 transition-transform duration-200" href="./about.html">Certificaciones</a>
+                <a class="font-body-md text-on-surface-variant hover:text-secondary hover:translate-x-1 transition-transform duration-200" href="./contact.html">Contacto</a>
+            </div>
+
+            <!-- Column 4: Contact Info -->
+            <div class="flex flex-col gap-4">
+                <h4 class="font-label-md text-on-surface uppercase tracking-widest mb-4">Ubicación</h4>
+                <p class="font-body-md text-on-surface-variant">Centro Tecnológico, Suite 202</p>
+                <p class="font-body-md text-on-surface-variant">+34 900 800 700</p>
+                <p class="font-body-md text-on-surface-variant">info@vortex-luxury.com</p>
+            </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="mt-16 pt-8 border-t border-outline-variant/10 px-margin-edge max-w-container-max mx-auto text-center">
+            <p class="font-body-md text-on-surface-variant text-label-sm">© 2024 Vortex Residential Electrical Engineering. Todos los derechos reservados. Técnica, Arte y Control.</p>
+        </div>
+    </footer>
+
+    <!-- ============================================
+         SCRIPTS
+         ============================================ -->
+    <script src="./assets/js/tailwind-config.js"></script>
+
+</body>
+</html>

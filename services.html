@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html class="dark" lang="es">
+<head>
+    <!-- ============================================
+         META INFORMATION & DOCUMENT SETUP
+         ============================================ -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Servicios de VORTEX - Soluciones integrales en instalaciones eléctricas, domótica, seguridad y energía renovable.">
+    <meta name="keywords" content="servicios eléctricos, domótica, automatización, seguridad, energía solar, consultoría técnica">
+    
+    <title>Servicios | VORTEX</title>
+
+    <!-- ============================================
+         EXTERNAL STYLESHEETS & FONTS
+         ============================================ -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+    <link href="./assets/css/global.css" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+    <!-- ============================================
+         TAILWIND CONFIGURATION
+         ============================================ -->
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary": "#b9c7e4",
+                        "on-primary": "#233148",
+                        "secondary": "#f47c20",
+                        "on-secondary": "#ffffff",
+                        "surface": "#08132a",
+                        "surface-container": "#151f37",
+                        "on-surface": "#d9e2ff",
+                        "on-surface-variant": "#c5c6cd",
+                        "background": "#08132a",
+                        "outline": "#8f9097",
+                        "outline-variant": "#44474d",
+                    },
+                    "spacing": {
+                        "unit": "8px",
+                        "section-gap": "120px",
+                        "margin-edge": "40px",
+                        "container-max": "1280px",
+                        "gutter": "24px"
+                    },
+                },
+            },
+        }
+    </script>
+
+    <!-- ============================================
+         PAGE-SPECIFIC STYLES
+         ============================================ -->
+    <style>
+        body {
+            background-color: #08132a;
+            color: #d9e2ff;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .glass-panel {
+            background: rgba(17, 34, 64, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(35, 53, 84, 0.5);
+        }
+
+        .energy-glow:hover {
+            box-shadow: 0 0 30px rgba(244, 124, 32, 0.15);
+        }
+
+        .circuit-bg {
+            background-image: radial-gradient(circle at 2px 2px, rgba(35, 53, 84, 0.3) 1px, transparent 0);
+            background-size: 40px 40px;
+        }
+    </style>
+</head>
+
+<body class="bg-background text-on-background selection:bg-secondary selection:text-on-secondary">
+
+    <!-- ============================================
+         TOP NAVIGATION BAR
+         ============================================ -->
+    <header class="bg-surface/80 backdrop-blur-md fixed top-0 w-full z-50 border-b border-outline-variant/30 shadow-sm">
+        <nav class="flex items-center justify-between px-margin-edge py-unit h-20 max-w-container-max mx-auto">
+            <!-- Logo & Brand -->
+            <div class="flex items-center gap-3">
+                <img alt="Vortex Logo" class="w-10 h-10 object-contain" src="./assets/images/logo/vortex-logo-header.png">
+                <div class="font-headline-md text-headline-md font-bold tracking-tighter text-on-surface">VORTEX</div>
+            </div>
+
+            <!-- Navigation Links (Desktop) -->
+            <div class="hidden md:flex items-center gap-10">
+                <a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors" href="./index.html">Inicio</a>
+                <a class="font-label-md text-label-md text-secondary font-bold border-b-2 border-secondary pb-1" href="./services.html">Servicios</a>
+                <a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors" href="./about.html">Nosotros</a>
+                <a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors" href="./contact.html">Contacto</a>
+            </div>
+
+            <!-- CTA Button -->
+            <button class="bg-secondary text-on-secondary px-6 py-2 font-label-md text-label-md hover:opacity-90 active:scale-95 transition-all duration-300">
+                Solicitar Cotización
+            </button>
+        </nav>
+    </header>
+
+    <main class="pt-32 circuit-bg">
+        <!-- ============================================
+             PAGE HEADER
+             ============================================ -->
+        <section class="px-margin-edge max-w-container-max mx-auto mb-20 text-center">
+            <h1 class="font-headline-xl text-headline-xl text-on-surface mb-6">Nuestros <span class="text-secondary">Servicios</span></h1>
+            <p class="font-body-lg text-body-lg text-on-surface-variant max-w-3xl mx-auto">
+                En Vortex entregamos soluciones eléctricas integrales con altos estándares de seguridad, eficiencia y cumplimiento normativo. Trabajamos con clientes domiciliarios, comerciales e industriales.
+            </p>
+        </section>
+
+        <!-- ============================================
+             SERVICES GRID
+             ============================================ -->
+        <section class="px-margin-edge max-w-container-max mx-auto mb-section-gap">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+                <!-- Service 1: Instalaciones Eléctricas -->
+                <div class="glass-panel rounded-lg overflow-hidden flex flex-col energy-glow transition-all duration-300">
+                    <div class="h-48 w-full overflow-hidden">
+                        <img alt="Instalaciones Eléctricas" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAx6wb21tEP_ReZJ42kky5s6c2F6Bu55U8JeIgz9-8tCz_4v1DCh5B0x7q3LBM_vnir1yGcLmF_8iRQyjVWpQ3Lf3nsHXneQnZNglaUI1wZkm0Nix6-s7hRdW-SZ1u9qYNwqvOu2QhiBdRjAZdOqBmexlMFfXsVkvcCHunkHiJKVwHB8us8e9jV3ILDJj-TwBoqagNT5mg6Dq6bL7zCAwPR1gDENgBs7WeXiXXhQ8W4tJNIbbMJyH8CiVnZ6gv7CpW9PQZw5Jjjtyc">
+                    </div>
+                    <div class="p-8 flex-1 flex flex-col">
+                        <h3 class="font-headline-md text-2xl text-on-surface mb-3">Instalaciones Eléctricas</h3>
+                        <p class="font-body-md text-on-surface-variant mb-6">Realizamos instalaciones completas desde cero o ampliaciones.</p>
+                        <ul class="space-y-3 mb-8 flex-1">
+                            <li class="flex items-center gap-2 text-on-surface-variant font-body-md"><span class="material-symbols-outlined text-secondary text-xl">check_circle</span> Casas/oficinas/plantas</li>
+                            <li class="flex items-center gap-2 text-on-surface-variant font-body-md"><span class="material-symbols-outlined text-secondary text-xl">check_circle</span> Distribución eficiente</li>
+                            <li class="flex items-center gap-2 text-on-surface-variant font-body-md"><span class="material-symbols-outlined text-secondary text-xl">check_circle</span> Sistemas certificados</li>
+                        </ul>
+                        <a href="./contact.html" class="bg-secondary text-on-secondary py-3 px-6 rounded-DEFAULT font-label-md text-center hover:opacity-90 transition-all">Cotiza tu instalación</a>
+                    </div>
+                </div>
+
+                <!-- Service 2: Mantenimiento -->
+                <div class="glass-panel rounded-lg overflow-hidden flex flex-col energy-glow transition-all duration-300">
+                    <div class="h-48 w-full overflow-hidden">
+                        <img alt="Mantención y Reparación" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSdmYFzdkqmGAKq0xdfGYErww6x3TP9k77swyjfNfQxtu8BUPu7SzqRBhdnow6rX6ZNulpUf3RjbR14FAeeBUcBRIhT8F6F7LuN3gizk-g-0cb2kk3vbDj-PdzTB5AkofR_2kk5K9QWHXLHFAmcfjtvw6oWtvmOMwCA7BdLwzNnJURY5h2nZsHq0FPSn0t_-gJXEuBd8NTFczAsQwQnoXEwc0Nh7DmU9aDtiUx7IxH3OxKvmS_kXpgG-t-LOMImSnBKqfpzIxwY9k">
+                    </div>
+                    <div class="p-8 flex-1 flex flex-col">
+                        <h3 class="font-headline-md text-2xl text-on-surface mb-3">Mantención y Reparación</h3>
+                        <p class="font-body-md text-on-surface-variant mb-6">Detectamos fallas, sobrecargas y cortocircuitos.</p>
+                        <ul class="space-y-3 mb-8 flex-1">
+                            <li class="flex items-center gap-2 text-on-surface-variant font-body-md"><span class="material-symbols-outlined text-secondary text-xl">check_circle</span> Diagnóstico preciso</li>
+                            <li class="flex items-center gap-2 text-on-surface-variant font-body-md"><span class="material-symbols-outlined text-secondary text-xl">check_circle</span> Reparaciones seguras</li>
+                            <li class="flex items-center gap-2 text-on-surface-variant font-body-md"><span class="material-symbols-outlined text-secondary text-xl">check_circle</span> Reducción de fallas</li>
+                        </ul>
+                        <a href="./contact.html" class="bg-secondary text-on-secondary py-3 px-6 rounded-DEFAULT font-label-md text-center hover:opacity-90 transition-all">Contáctanos ahora</a>
+                    </div>
+                </div>
+
+                <!-- Service 3: Normalización -->
+                <div class="glass-panel rounded-lg overflow-hidden flex flex-col energy-glow transition-all duration-300">
+                    <div class="h-48 w-full overflow-hidden">
+                        <img alt="Normalización y Certificación" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDjZZv9-lyzzZ4vFpC4dqq3Ntm9JP21GkN8Wa39879CKvzw6XfV42vISCZ1JyzbJaER1S_bDhKsfb6qKm40PIEIrGzQNNSa4tUaphUObBlnqbS5tk6xvFd5rPVmuyHYFZtzNopXCqDyVTwb1u1mO--IkRvHKgL6t4rRt-AEJt3C25MfxtYU3Tw_hRhN3tgiMOjjBo9OIisMOWqEJ1rFRT3EJ9vIQv-USheUYXl1pnUAu7pMghp94lCL10D2ZBSXgGlAhptC2GyzLdI">
+                    </div>
+                    <div class="p-8 flex-1 flex flex-col">
+                        <h3 class="font-headline-md text-2xl text-on-surface mb-3">Normalización y Certificación</h3>
+                        <p class="font-body-md text-on-surface-variant mb-6">Regularizamos instalaciones antiguas para cumplir requisitos legales.</p>
+                        <ul class="space-y-3 mb-8 flex-1">
+                            <li class="flex items-center gap-2 text-on-surface-variant font-body-md"><span class="material-symbols-outlined text-secondary text-xl">check_circle</span> Adecuación normativa</li>
+                            <li class="flex items-center gap-2 text-on-surface-variant font-body-md"><span class="material-symbols-outlined text-secondary text-xl">check_circle</span> Preparación para certificación</li>
+                            <li class="flex items-center gap-2 text-on-surface-variant font-body-md"><span class="material-symbols-outlined text-secondary text-xl">check_circle</span> Respaldo legal</li>
+                        </ul>
+                        <a href="./contact.html" class="bg-secondary text-on-secondary py-3 px-6 rounded-DEFAULT font-label-md text-center hover:opacity-90 transition-all">Regulariza tu instalación</a>
+                    </div>
+                </div>
+
+                <!-- Service 4: Proyectos -->
+                <div class="glass-panel rounded-lg overflow-hidden flex flex-col energy-glow transition-all duration-300">
+                    <div class="h-48 w-full overflow-hidden">
+                        <img alt="Proyectos Eléctricos" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDqUwEyvQg4Fr0HdP3sL5M7N0VK5zidul_5Io29YFTV-LOdwB_a1v4ARtR4TXKMHBD0X7dNZfULQRsujUAVZFbzvUNexfWyeN1Q-P-1G914DxV7VJqPow3f5e2nIcM8Sa2ZlMCHqy2gZ60KBrAXSA85GYyMKy36ajLeWdERm60cI7cbhy2_aPZp6gYfSzIpxJMUdebLU8B8bnGxz5yToGOGIevdJ0CzCT70T9iqpyR0tZm7bdAHMoYp3D7rhkxH4esl5u_JVv8lW58">
+                    </div>
+                    <div class="p-8 flex-1 flex flex-col">
+                        <h3 class="font-headline-md text-2xl text-on-surface mb-3">Proyectos Eléctricos</h3>
+                        <p class="font-body-md text-on-surface-variant mb-6">Desarrollamos proyectos desde el diseño hasta la ejecución.</p>
+                        <ul class="space-y-3 mb-8 flex-1">
+                            <li class="flex items-center gap-2 text-on-surface-variant font-body-md"><span class="material-symbols-outlined text-secondary text-xl">check_circle</span> Planificación detallada</li>
+                            <li class="flex items-center gap-2 text-on-surface-variant font-body-md"><span class="material-symbols-outlined text-secondary text-xl">check_circle</span> Optimización de recursos</li>
+                            <li class="flex items-center gap-2 text-on-surface-variant font-body-md"><span class="material-symbols-outlined text-secondary text-xl">check_circle</span> Supervisión profesional</li>
+                        </ul>
+                        <a href="./contact.html" class="bg-secondary text-on-secondary py-3 px-6 rounded-DEFAULT font-label-md text-center hover:opacity-90 transition-all">Inicia tu proyecto</a>
+                    </div>
+                </div>
+
+                <!-- Service 5: Iluminación -->
+                <div class="glass-panel rounded-lg overflow-hidden flex flex-col energy-glow transition-all duration-300">
+                    <div class="h-48 w-full overflow-hidden">
+                        <img alt="Sistemas de Iluminación" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVLhuhtofmcw7w1DdSLTXqmc3AzQOviVb0NWkwYltHsIeimelJDsux5NIZTTctS6VIWL-g9YrqhucHVCCKWsecBpn8cvp-goRHQn29oMAWPTDpVyfFxVtuL9qiViPZiQn2cTwAvNCupMq4yjqxau-MRXsLE0XAF_F8ALyri_6ePDwTm2zZe26H5bj6P6_R6zWOnEpI8uOJ9tBx2Hj6w2UVXS7vbkpdCbYuJWG33PnuM5fbmF8QB5Igzg_Xd2QwT0QLQ3yB7NpUPjo">
+                    </div>
+                    <div class="p-8 flex-1 flex flex-col">
+                        <h3 class="font-headline-md text-2xl text-on-surface mb-3">Sistemas de Iluminación</h3>
+                        <p class="font-body-md text-on-surface-variant mb-6">Soluciones modernas y eficientes adaptadas a cada espacio.</p>
+                        <ul class="space-y-3 mb-8 flex-1">
+                            <li class="flex items-center gap-2 text-on-surface-variant font-body-md"><span class="material-symbols-outlined text-secondary text-xl">check_circle</span> Iluminación interior/exterior</li>
+                            <li class="flex items-center gap-2 text-on-surface-variant font-body-md"><span class="material-symbols-outlined text-secondary text-xl">check_circle</span> Ahorro energético</li>
+                            <li class="flex items-center gap-2 text-on-surface-variant font-body-md"><span class="material-symbols-outlined text-secondary text-xl">check_circle</span> Mejora estética</li>
+                        </ul>
+                        <a href="./contact.html" class="bg-secondary text-on-secondary py-3 px-6 rounded-DEFAULT font-label-md text-center hover:opacity-90 transition-all">Transforma tus espacios</a>
+                    </div>
+                </div>
+
+                <!-- Service 6: Automatización -->
+                <div class="glass-panel rounded-lg overflow-hidden flex flex-col energy-glow transition-all duration-300">
+                    <div class="h-48 w-full overflow-hidden">
+                        <img alt="Tableros Eléctricos" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD18MduUBzITOwlzattCs5CBlsDUjCag7Ib_OhOmb_vLar-O6IfLPwpPpav3hev-lNxU_MuC3sTtPrlGAC-usVlqikKhLuIO9e3XQqhevq2KmhvlG7EEJM0IMJtu6hrzlsJCVAVrNBSEovACFq8bUzAzGS8MocBsYgkNEcrKDBZpH32iIrW_SO2LAGNwi8U1Puk7dK1DRtcr7UGAFDATpqVqZdcWY6DCVlJMvQ-bNuzhBQbDWvB-KmtSEmwX8IUKbeVNwYLJEYFcvs">
+                    </div>
+                    <div class="p-8 flex-1 flex flex-col">
+                        <h3 class="font-headline-md text-2xl text-on-surface mb-3">Tableros y Automatización</h3>
+                        <p class="font-body-md text-on-surface-variant mb-6">Configuración de tableros y sistemas automatizados.</p>
+                        <ul class="space-y-3 mb-8 flex-1">
+                            <li class="flex items-center gap-2 text-on-surface-variant font-body-md"><span class="material-symbols-outlined text-secondary text-xl">check_circle</span> Armado y montaje</li>
+                            <li class="flex items-center gap-2 text-on-surface-variant font-body-md"><span class="material-symbols-outlined text-secondary text-xl">check_circle</span> Sistemas inteligentes</li>
+                            <li class="flex items-center gap-2 text-on-surface-variant font-body-md"><span class="material-symbols-outlined text-secondary text-xl">check_circle</span> Control eficiente</li>
+                        </ul>
+                        <a href="./contact.html" class="bg-secondary text-on-secondary py-3 px-6 rounded-DEFAULT font-label-md text-center hover:opacity-90 transition-all">Optimiza tu sistema</a>
+                    </div>
+                </div>
+
+                <!-- Service 7: Energías Renovables -->
+                <div class="glass-panel rounded-lg overflow-hidden flex flex-col energy-glow transition-all duration-300">
+                    <div class="h-48 w-full overflow-hidden">
+                        <img alt="Energías Renovables" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBUjhjbi7wlDP-xsgYZfSBgEiVjmT0Iy-ZGR9uN2UmmWqrUvbP92StYE8nBj_dqGJBik1eMJ31SkuHYLg-Dm0PeuXUaRIU8m-KmwTIKz_DVfvXjeD8iTuc9SgYDC19rsXFSeVPrshMgow1ialvLQEOmGgrsywcXhuGoDypTcO5rYecLtyQrba_NCpw50Rlboe0KVij_JrjC5KTYOktXfqnVaJgAmmKBbgqjgUq3-Oy0wRAD9besf2Kfys666Jq1uluKgcZCpBzTNk0">
+                    </div>
+                    <div class="p-8 flex-1 flex flex-col">
+                        <h3 class="font-headline-md text-2xl text-on-surface mb-3">Energías Renovables</h3>
+                        <p class="font-body-md text-on-surface-variant mb-6">Sistemas solares para reducir costos e impacto ambiental.</p>
+                        <ul class="space-y-3 mb-8 flex-1">
+                            <li class="flex items-center gap-2 text-on-surface-variant font-body-md"><span class="material-symbols-outlined text-secondary text-xl">check_circle</span> Instalación paneles</li>
+                            <li class="flex items-center gap-2 text-on-surface-variant font-body-md"><span class="material-symbols-outlined text-secondary text-xl">check_circle</span> Soluciones sostenibles</li>
+                            <li class="flex items-center gap-2 text-on-surface-variant font-body-md"><span class="material-symbols-outlined text-secondary text-xl">check_circle</span> Ahorro a largo plazo</li>
+                        </ul>
+                        <a href="./contact.html" class="bg-secondary text-on-secondary py-3 px-6 rounded-DEFAULT font-label-md text-center hover:opacity-90 transition-all">Empieza a ahorrar</a>
+                    </div>
+                </div>
+
+                <!-- Service 8: Mantenimiento Preventivo -->
+                <div class="glass-panel rounded-lg overflow-hidden flex flex-col energy-glow transition-all duration-300">
+                    <div class="h-48 w-full overflow-hidden">
+                        <img alt="Mantenimiento" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCSbdLB6wZkVdWWRCNngJ7QHFWhwabFL-34k8Qp7YrGPgM85KBcgeF-inYF7cyJ_hmS29N8_ChLe3JIOglLbmGd3zjoeJE3KiOLxkGNHN_1GVh3X9Fee52YJ9cRcZW7hoo2TOz_6q_caWNuEQKGYC93watbIg0T_g6WOivu4NQHDUYNrrrdRFq7f8raQc7z7AOtBpx8lHT3tSHiRGQdG3eMbvPLDJTXuYjUTgTUmgX3Sh7RP_EEvlnUm9SrpvBS6ez_7b7ZLZAgoLA">
+                    </div>
+                    <div class="p-8 flex-1 flex flex-col">
+                        <h3 class="font-headline-md text-2xl text-on-surface mb-3">Mantenimiento Proactivo</h3>
+                        <p class="font-body-md text-on-surface-variant mb-6">Planes para prevenir fallas y atención rápida.</p>
+                        <ul class="space-y-3 mb-8 flex-1">
+                            <li class="flex items-center gap-2 text-on-surface-variant font-body-md"><span class="material-symbols-outlined text-secondary text-xl">check_circle</span> Inspecciones periódicas</li>
+                            <li class="flex items-center gap-2 text-on-surface-variant font-body-md"><span class="material-symbols-outlined text-secondary text-xl">check_circle</span> Prevención de fallas</li>
+                            <li class="flex items-center gap-2 text-on-surface-variant font-body-md"><span class="material-symbols-outlined text-secondary text-xl">check_circle</span> Continuidad operativa</li>
+                        </ul>
+                        <a href="./contact.html" class="bg-secondary text-on-secondary py-3 px-6 rounded-DEFAULT font-label-md text-center hover:opacity-90 transition-all">Agenda mantenimiento</a>
+                    </div>
+                </div>
+
+                <!-- Service 9: Asesorías -->
+                <div class="glass-panel rounded-lg overflow-hidden flex flex-col energy-glow transition-all duration-300">
+                    <div class="h-48 w-full overflow-hidden">
+                        <img alt="Asesorías Técnicas" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDjPr8xk_vysLxGTVhPhcTePbEUv6JH0hzGXjVCGQT1ET0s_PWbUuZ6mgcNj5v-ftRJhkId0cZidQXaxNbNFTblMjlSW47Tb1f38Hp8y2qvEN6XKWX_pzTuofNFvNsEcO6ESVnxdt0aUUmJFl4T7H7IuqQ_tifmNAmBnfyXiI6yJ5KooNwJwTIOtVEXKkPk2EvuTtn_kKvTTZrM0pg0yatM3prP3a8d4-mjkLizfXkEUTGNc5M8d4nI3eEwh8jJI3jjG-DQ-WZlVI0">
+                    </div>
+                    <div class="p-8 flex-1 flex flex-col">
+                        <h3 class="font-headline-md text-2xl text-on-surface mb-3">Asesorías Especializadas</h3>
+                        <p class="font-body-md text-on-surface-variant mb-6">Orientación profesional para decisiones informadas.</p>
+                        <ul class="space-y-3 mb-8 flex-1">
+                            <li class="flex items-center gap-2 text-on-surface-variant font-body-md"><span class="material-symbols-outlined text-secondary text-xl">check_circle</span> Evaluación técnica</li>
+                            <li class="flex items-center gap-2 text-on-surface-variant font-body-md"><span class="material-symbols-outlined text-secondary text-xl">check_circle</span> Optimización de sistemas</li>
+                            <li class="flex items-center gap-2 text-on-surface-variant font-body-md"><span class="material-symbols-outlined text-secondary text-xl">check_circle</span> Cumplimiento normativo</li>
+                        </ul>
+                        <a href="./contact.html" class="bg-secondary text-on-secondary py-3 px-6 rounded-DEFAULT font-label-md text-center hover:opacity-90 transition-all">Consulta con expertos</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================
+             CTA SECTION
+             ============================================ -->
+        <section class="py-section-gap px-margin-edge">
+            <div class="max-w-container-max mx-auto glass-panel p-16 rounded-lg text-center relative overflow-hidden">
+                <div class="relative z-10">
+                    <h2 class="font-headline-lg text-headline-lg text-on-surface mb-6">¿Preparado para el hogar del futuro?</h2>
+                    <p class="font-body-lg text-body-lg text-on-surface-variant mb-10 max-w-2xl mx-auto">Nuestros consultores técnicos le guiarán en el diseño de su infraestructura eléctrica de alta gama.</p>
+                    <div class="flex flex-col sm:flex-row gap-6 justify-center">
+                        <a href="./contact.html" class="bg-secondary text-on-secondary px-10 py-4 font-label-md text-label-md hover:opacity-90 transition-all active:scale-95 shadow-lg inline-block">SOLICITAR CONSULTA PRIVADA</a>
+                        <button class="border border-outline text-on-surface px-10 py-4 font-label-md text-label-md hover:bg-surface-variant transition-all">BROCHURE RESIDENCIAL</button>
+                    </div>
+                </div>
+                <div class="absolute top-0 right-0 p-4 opacity-5">
+                    <span class="material-symbols-outlined text-[300px]" style="color: #f47c20;">electric_bolt</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ============================================
+         FOOTER
+         ============================================ -->
+    <footer class="w-full pt-section-gap pb-8 bg-surface-container-lowest border-t border-outline-variant/20">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-edge max-w-container-max mx-auto">
+            <!-- Footer Column 1 -->
+            <div class="col-span-1 md:col-span-1">
+                <div class="flex items-center gap-2 mb-6">
+                    <img alt="Vortex Logo" class="w-8 h-8 object-contain" src="./assets/images/logo/vortex-logo-header.png">
+                    <div class="font-headline-md text-headline-md text-on-surface">VORTEX</div>
+                </div>
+                <p class="font-body-md text-body-md text-on-surface-variant">Líderes en ingeniería eléctrica de alta precisión para el sector residencial de lujo y domótica avanzada.</p>
+            </div>
+
+            <!-- Footer Column 2 -->
+            <div>
+                <h4 class="font-label-md text-label-md text-on-surface mb-6">SERVICIOS</h4>
+                <ul class="space-y-4">
+                    <li><a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary hover:translate-x-1 transition-all duration-200 block" href="./services.html">Instalaciones Eléctricas</a></li>
+                    <li><a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary hover:translate-x-1 transition-all duration-200 block" href="./services.html">Normalización Certificada</a></li>
+                    <li><a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary hover:translate-x-1 transition-all duration-200 block" href="./services.html">Infraestructura Crítica</a></li>
+                    <li><a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary hover:translate-x-1 transition-all duration-200 block" href="./services.html">Carga EV Premium</a></li>
+                </ul>
+            </div>
+
+            <!-- Footer Column 3 -->
+            <div>
+                <h4 class="font-label-md text-label-md text-on-surface mb-6">LEGAL</h4>
+                <ul class="space-y-4">
+                    <li><a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary hover:translate-x-1 transition-all duration-200 block" href="#">Privacy Policy</a></li>
+                    <li><a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary hover:translate-x-1 transition-all duration-200 block" href="#">Terms of Service</a></li>
+                    <li><a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary hover:translate-x-1 transition-all duration-200 block" href="#">Quality Standards</a></li>
+                    <li><a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary hover:translate-x-1 transition-all duration-200 block" href="#">Certificaciones</a></li>
+                </ul>
+            </div>
+
+            <!-- Footer Column 4 -->
+            <div>
+                <h4 class="font-label-md text-label-md text-on-surface mb-6">CONTACTO</h4>
+                <p class="font-body-md text-body-md text-on-surface-variant mb-2">exclusive@vortex-services.com</p>
+                <p class="font-body-md text-body-md text-on-surface-variant">+34 912 345 678</p>
+                <p class="font-body-md text-body-md text-on-surface-variant mt-4">Atención VIP: C. de Serrano, Madrid</p>
+            </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="max-w-container-max mx-auto px-margin-edge mt-16 pt-8 border-t border-outline-variant/10 text-center">
+            <p class="font-body-md text-body-md text-on-surface-variant">© 2024 Vortex Electrical Services. Elite Engineering Solutions.</p>
+        </div>
+    </footer>
+
+    <!-- ============================================
+         SCRIPTS
+         ============================================ -->
+    <script src="./assets/js/tailwind-config.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html class="dark" lang="es">
+<head>
+    <!-- ============================================
+         META INFORMATION & DOCUMENT SETUP
+         ============================================ -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sobre VORTEX - Especialistas en domótica residencial premium y soluciones eléctricas de alto rendimiento.">
+    <meta name="keywords" content="sobre nosotros, equipo, misión, visión, certificaciones, vortex">
+    
+    <title>Sobre Nosotros | VORTEX</title>
+
+    <!-- ============================================
+         EXTERNAL STYLESHEETS & FONTS
+         ============================================ -->
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+    <link href="./assets/css/global.css" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+    <!-- ============================================
+         TAILWIND CONFIGURATION
+         ============================================ -->
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary": "#b9c7e4",
+                        "secondary": "#F7941D",
+                        "on-secondary": "#000000",
+                        "surface": "#08132a",
+                        "surface-container-low": "#101b33",
+                        "on-surface": "#d9e2ff",
+                        "on-surface-variant": "#c5c6cd",
+                        "background": "#08132a",
+                        "outline": "#8f9097",
+                        "outline-variant": "#44474d",
+                    },
+                    "spacing": {
+                        "unit": "8px",
+                        "section-gap": "120px",
+                        "margin-edge": "40px",
+                        "container-max": "1280px",
+                        "gutter": "24px"
+                    },
+                },
+            },
+        }
+    </script>
+
+    <!-- ============================================
+         PAGE-SPECIFIC STYLES
+         ============================================ -->
+    <style>
+        body {
+            background-color: #08132a;
+            color: #d9e2ff;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .glass-panel {
+            background: rgba(17, 34, 64, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(35, 53, 84, 0.5);
+        }
+
+        .energy-glow:hover {
+            box-shadow: 0 0 30px rgba(247, 148, 29, 0.15);
+        }
+
+        .circuit-border {
+            position: relative;
+        }
+
+        .circuit-border::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 20px;
+            height: 20px;
+            border-top: 2px solid #F7941D;
+            border-right: 2px solid #F7941D;
+        }
+    </style>
+</head>
+
+<body class="bg-background text-on-background font-body-md overflow-x-hidden">
+
+    <!-- ============================================
+         TOP NAVIGATION BAR
+         ============================================ -->
+    <nav class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-md border-b border-outline-variant/30 shadow-sm h-20">
+        <div class="flex items-center justify-between px-margin-edge py-unit h-full max-w-container-max mx-auto">
+            <!-- Logo & Brand -->
+            <div class="flex items-center gap-2">
+                <img alt="Vortex Logo" class="h-10 w-auto" src="./assets/images/logo/vortex-logo-header.png">
+                <div class="font-headline-md text-headline-md font-bold tracking-tighter text-on-surface">VORTEX</div>
+            </div>
+
+            <!-- Navigation Links (Desktop) -->
+            <div class="hidden md:flex gap-8">
+                <a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors" href="./index.html">Inicio</a>
+                <a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors" href="./services.html">Servicios</a>
+                <a class="font-label-md text-label-md text-secondary font-bold border-b-2 border-secondary pb-1" href="./about.html">Nosotros</a>
+                <a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors" href="./contact.html">Contacto</a>
+            </div>
+
+            <!-- CTA Button -->
+            <button class="bg-secondary text-on-secondary px-6 py-2 font-label-md text-label-md rounded-DEFAULT active:scale-95 transition-all duration-300 hover:brightness-110">
+                Solicitar Presupuesto
+            </button>
+        </div>
+    </nav>
+
+    <main>
+        <!-- ============================================
+             HERO SECTION
+             ============================================ -->
+        <header class="relative pt-40 pb-section-gap px-margin-edge max-w-container-max mx-auto overflow-hidden">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter items-center">
+                <!-- Left Column: Text -->
+                <div class="z-10">
+                    <!-- Badge -->
+                    <div class="inline-flex items-center gap-2 mb-6 px-3 py-1 rounded-full border border-secondary/30 bg-secondary/5">
+                        <span class="material-symbols-outlined text-secondary scale-75" style="font-variation-settings: 'FILL' 1;">home</span>
+                        <span class="text-secondary font-label-sm text-label-sm uppercase tracking-widest">hogar Vanguardista</span>
+                    </div>
+
+                    <!-- Main Heading -->
+                    <h1 class="font-headline-xl text-headline-xl mb-6">Especialistas en <span class="text-secondary">Hogares Inteligentes</span></h1>
+
+                    <!-- Description -->
+                    <p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl mb-10">
+                        En Vortex transformamos viviendas tradicionales en ecosistemas inteligentes y eficientes. No solo instalamos tecnología; diseñamos experiencias de confort, seguridad y ahorro energético personalizadas para cada familia.
+                    </p>
+
+                    <!-- Stats -->
+                    <div class="flex flex-wrap gap-6 border-l-2 border-secondary pl-6">
+                        <div>
+                            <div class="font-headline-md text-headline-md text-secondary">2.5k+</div>
+                            <div class="font-label-sm text-label-sm text-on-surface-variant">Hogares Conectados</div>
+                        </div>
+                        <div class="w-px bg-outline-variant/30 h-12 self-center"></div>
+                        <div>
+                            <div class="font-headline-md text-headline-md text-secondary">24/7</div>
+                            <div class="font-label-sm text-label-sm text-on-surface-variant">Soporte Técnico</div>
+                        </div>
+                        <div class="w-px bg-outline-variant/30 h-12 self-center"></div>
+                        <div>
+                            <div class="font-headline-md text-headline-md text-secondary">100%</div>
+                            <div class="font-label-sm text-label-sm text-on-surface-variant">Satisfacción</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Image -->
+                <div class="relative">
+                    <div class="aspect-square rounded-lg overflow-hidden glass-panel p-2">
+                        <img alt="Modern Smart Home Interior" 
+                             class="w-full h-full object-cover rounded-lg" 
+                             src="https://lh3.googleusercontent.com/aida-public/AB6AXuCdWYzTWVvRe-9na5AOoljybcEgiAp7YML-W9IdHWfBgpWNXWbz58hPQqnlWv111zVwodxubcksd6ktpbLpdl9u4nAD0-p9ZZ5l7xtlToFKAengrXhA9xICJiX_sOO7yrKqcn3nKLyllF3by0FJids582fMDLBb0YMdEypO9J1iGnKYd5MIkQBhEsVaYdT9oqCxDuL1z5R99qJTotqCTuyvcUpxF5bKOzHiFY5WEfOGYIhZPS3DOBlIWDgqOEZYhI3XSi7Uoi8QKmA">
+                    </div>
+                    <div class="absolute -bottom-6 -left-6 w-32 h-32 bg-secondary/10 blur-3xl"></div>
+                    <div class="absolute -top-6 -right-6 w-32 h-32 bg-primary/10 blur-3xl"></div>
+                </div>
+            </div>
+        </header>
+
+        <!-- ============================================
+             MISSION & VISION SECTION (BENTO GRID)
+             ============================================ -->
+        <section class="py-section-gap px-margin-edge max-w-container-max mx-auto bg-surface-container-low rounded-xl">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+                <!-- Section Title -->
+                <div class="md:col-span-12 mb-8">
+                    <h2 class="font-headline-lg text-headline-lg text-center">Nuestros <span class="text-secondary">Fundamentos</span></h2>
+                </div>
+
+                <!-- Mission Card -->
+                <div class="md:col-span-7 glass-panel p-10 rounded-lg energy-glow transition-all duration-300 circuit-border">
+                    <span class="material-symbols-outlined text-secondary text-5xl mb-6">house_with_shield</span>
+                    <h3 class="font-headline-md text-headline-md mb-4">Nuestra Misión</h3>
+                    <p class="font-body-lg text-body-lg text-on-surface-variant">
+                        Empoderar a las familias mediante soluciones de automatización intuitivas que mejoren su calidad de vida. Fusionamos la ingeniería de precisión con un diseño centrado en el usuario para crear hogares que no solo responden a sus necesidades, sino que se anticipan a ellas, garantizando seguridad y eficiencia en cada rincón.
+                    </p>
+                </div>
+
+                <!-- Certification Card -->
+                <div class="md:col-span-5 bg-secondary p-10 rounded-lg flex flex-col justify-between items-start">
+                    <div>
+                        <span class="material-symbols-outlined text-on-secondary text-4xl mb-4">gpp_good</span>
+                        <h3 class="font-headline-md text-headline-md text-on-secondary mb-2">Hogar Seguro</h3>
+                        <p class="font-body-md text-body-md text-on-secondary/90">
+                            Certificados en Superintendencia de Electricidad y Combustibles (SEC). Cumplimos con todos los protocolos de seguridad eléctrica residencial.</p>
+                    </div>
+                    <ul class="mt-6 space-y-2">
+                        <li class="flex items-center gap-2 text-on-secondary font-label-md">
+                            <span class="material-symbols-outlined text-sm">check_circle</span>Acreditación SEC
+                        </li>
+                        <li class="flex items-center gap-2 text-on-secondary font-label-md">
+                            <span class="material-symbols-outlined text-sm">check_circle</span>Normativa vigente en Chile
+                        </li>
+                        <li class="flex items-center gap-2 text-on-secondary font-label-md">
+                            <span class="material-symbols-outlined text-sm">check_circle</span>RIC 2021
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Vision Card -->
+                <div class="md:col-span-12 glass-panel p-10 rounded-lg energy-glow transition-all duration-300 relative overflow-hidden group">
+                    <div class="flex flex-col md:flex-row gap-10 items-center">
+                        <div class="md:w-2/3">
+                            <span class="material-symbols-outlined text-secondary text-5xl mb-6">lightbulb</span>
+                            <h3 class="font-headline-md text-headline-md mb-4">Nuestra Visión</h3>
+                            <p class="font-body-lg text-body-lg text-on-surface-variant">
+                                Convertirnos en el referente indiscutible de la domótica residencial premium en América Latina. Aspiramos a un futuro donde la tecnología sea invisible y armoniosa, permitiendo que cada vivienda sea un santuario de eficiencia energética y bienestar inteligente para el año 2030.
+                            </p>
+                        </div>
+                        <div class="md:w-1/3 aspect-video rounded-lg overflow-hidden">
+                            <img alt="Modern Connected Home Exterior" 
+                                 class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" 
+                                 src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3hWzwVfHwOcKBf7PKbLwpguud5AwlV0YP_mYTJyKekLPfZyHFxK5B0utu5K5Lww9MqXJN8jesUwVPijyYZ7IW-TqMLydBMiaF3hRMvh0vbRR5EXEndtEChwUIgTzpYx6Jgd4PZbYbvABu6wvUmM2PL3VtkSE7TeGU-PeciVnWtyEaymgZGspXjpEk6z_kxMDVb2FzaJfzIKpDGxzNaY4a4RQZ8kcvehHjagtj_XbiAHqnfRmHLE56zmGdqD0CvYEu-8uLDabZd8g">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================
+             TEAM SECTION
+             ============================================ -->
+        <section class="py-section-gap px-margin-edge max-w-container-max mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="font-headline-lg text-headline-lg mb-4">Expertos en <span class="text-secondary">Tu Bienestar</span></h2>
+                <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
+                    Nuestros especialistas combinan experiencia técnica en electrónica con una sensibilidad única para el diseño de interiores y la usabilidad doméstica.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter">
+                <!-- Team Member 1 -->
+                <div class="group">
+                    <div class="aspect-[4/5] rounded-lg overflow-hidden mb-6 relative">
+                        <img alt="Técnico Instalador Eléctrico" 
+                             class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" 
+                             src="https://lh3.googleusercontent.com/aida-public/AB6AXuDPaqtRJE0zlhdI1qqx_nDvj4DbI1cHiOKJC_Jr1mSOaLBqhqf278z-tWE8rUOjwpfnlpfRwY5DvGeC9Y8kHmBFWykBOLpknvEipo33MRyEbx_dkHFD7nxHCP7U-EnJjjCwqU3qNhM5AbceBB-Bq-vZsEDVhr1pLhRH1ycPoRrQV8DfDuiDEuk-ojW6ihb0Z2qFaiZkp8fa-vqJrH_ZIxEDcqWwCDAZcfPVrrhmzvUk-ezj6h9Xzmn2gah87Sqrm0afHTn6MiUhLVI">
+                        <div class="absolute inset-0 bg-secondary/10 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                        <div class="absolute bottom-4 left-4 flex gap-2">
+                            <div class="bg-secondary p-2 rounded-DEFAULT"><span class="material-symbols-outlined text-on-secondary text-sm">home</span></div>
+                        </div>
+                    </div>
+                    <h4 class="font-headline-md text-headline-md text-xl mb-1">Técnico Instalador</h4>
+                    <p class="font-label-md text-label-md text-secondary uppercase tracking-widest mb-2">sebastian ferrada b.</p>
+                    <div class="font-body-md text-body-md text-on-surface-variant italic">20 años desempeñándose en instalaciones eléctricas domiciliarias.</div>
+                </div>
+
+                <!-- Team Member 2 -->
+                <div class="group">
+                    <div class="aspect-[4/5] rounded-lg overflow-hidden mb-6 relative">
+                        <img alt="Especialista en Automatización" 
+                             class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" 
+                             src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCL7JO41AVZtp8Jp8AyMVoH0rY3YG1bPme3miT4Gxhjw6fyEwREGtLjRc0BYzrDznJLHU817CsD-APLubpNEcOjZ61aUpF1yEdVCFAp3RYVaPB5kVdBW7myOPX3zqI_ujlBTAxU4YXlGU6W0kG0NHamu2FEoxUKa2MkUFWxV7zm7OOi6VYBobY4GjyLu6VkTFFP9gYVvCm7O43H76aaRpWA2ZpLpsKtsVd-Me4dd46Ax1Ru0W7DR0v9OZiAXOwPN1xIR7F2xkDXsI">
+                        <div class="absolute inset-0 bg-secondary/10 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                        <div class="absolute bottom-4 left-4 flex gap-2">
+                            <div class="bg-secondary p-2 rounded-DEFAULT"><span class="material-symbols-outlined text-on-secondary text-sm">palette</span></div>
+                        </div>
+                    </div>
+                    <h4 class="font-headline-md text-headline-md text-xl mb-1">Técnico Automatización</h4>
+                    <p class="font-label-md text-label-md text-secondary uppercase tracking-widest mb-2">damian nuñez v.</p>
+                    <div class="font-body-md text-body-md text-on-surface-variant italic">Experto en tecnología de redes domésticas.</div>
+                </div>
+
+                <!-- Team Member 3 -->
+                <div class="group">
+                    <div class="aspect-[4/5] rounded-lg overflow-hidden mb-6 relative">
+                        <img alt="Ejecutiva de Proyectos" 
+                             class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" 
+                             src="https://lh3.googleusercontent.com/aida-public/AB6AXuBNDbrk0gfVEU5E9VVn6ks1DWyYCcGdo9OTRQBV2Pg-wRaxBJTs_ohcO5tWjZB2YNZRk_63OiTrNt5A6LPmIFQKYdSVrFcaOt1p71sZcMzPLjE2dNasP1dmEe5cEW4SG92JFJYI3PDDVTAXmLEQ4nCWSw69BCkP_RDKQi6Q5htVwOzHwUwlWLUNmSe0DmUQT0tYzIhWH-uBx9JH2SGWbAjmFz4BcauuKvGTeLgPIc9wtSNPo6kwIRsFttLJmIbAyHHJWVAe9QNxG3A">
+                        <div class="absolute inset-0 bg-secondary/10 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                        <div class="absolute bottom-4 left-4 flex gap-2">
+                            <div class="bg-secondary p-2 rounded-DEFAULT"><span class="material-symbols-outlined text-on-secondary text-sm">lock</span></div>
+                        </div>
+                    </div>
+                    <h4 class="font-headline-md text-headline-md text-xl mb-1">Ejecutiva de Proyectos</h4>
+                    <p class="font-label-md text-label-md text-secondary uppercase tracking-widest mb-2">patsy zuñiga e.</p>
+                    <div class="font-body-md text-body-md text-on-surface-variant italic">Líder de acompañamiento de proyectos.</div>
+                </div>
+
+                <!-- Team Member 4 -->
+                <div class="group">
+                    <div class="aspect-[4/5] rounded-lg overflow-hidden mb-6 relative">
+                        <img alt="Consultor de Proyectos" 
+                             class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" 
+                             src="https://lh3.googleusercontent.com/aida-public/AB6AXuChJ3EBAt5uOtTjkXJRI9cEOPxaEvvwA8d-jmxwkjgnRgtBHxcQbay-zdXBydmNTJWKk9vph7Oei7mWXRHm1tKnwgSpHIV40lBqQN-VWnr0tkXb2mz9NMd0M8yBtZfq_Q_2qaQfmjyyFMWOHOEeabX3nrUGmxuOyv79LaZA7eAZBB9VHixyCRn_tu5kA6OylONW-B5Hp1vR0YZSaiH3XLEMW7SAYQYpYCT-QfG_uyFjA7bApxQgngI95c5DuMu9dzIkgVKpqYhoUcY">
+                        <div class="absolute inset-0 bg-secondary/10 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                        <div class="absolute bottom-4 left-4 flex gap-2">
+                            <div class="bg-secondary p-2 rounded-DEFAULT"><span class="material-symbols-outlined text-on-secondary text-sm">support_agent</span></div>
+                        </div>
+                    </div>
+                    <h4 class="font-headline-md text-headline-md text-xl mb-1">Consultor Senior</h4>
+                    <p class="font-label-md text-label-md text-secondary uppercase tracking-widest mb-2">equipo vortex</p>
+                    <div class="font-body-md text-body-md text-on-surface-variant italic">Soporte y asesoramiento permanente.</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================
+             CERTIFICATION & SAFETY BANNER
+             ============================================ -->
+        <section class="py-20 border-y border-outline-variant/20 bg-surface-container-lowest">
+            <div class="px-margin-edge max-w-container-max mx-auto flex flex-col md:flex-row items-center justify-between gap-10">
+                <!-- Left Side: Message -->
+                <div class="flex items-center gap-6">
+                    <div class="w-16 h-16 rounded-full border-2 border-secondary flex items-center justify-center">
+                        <span class="material-symbols-outlined text-secondary text-3xl">verified</span>
+                    </div>
+                    <div>
+                        <h3 class="font-headline-md text-headline-md text-2xl">Compromiso de Privacidad Total</h3>
+                        <p class="font-body-md text-body-md text-on-surface-variant">Tus datos y tu hogar protegidos con estándares de seguridad militar.</p>
+                    </div>
+                </div>
+
+                <!-- Right Side: Certifications -->
+                <div class="flex flex-wrap gap-8 opacity-50">
+                    <div class="font-label-md text-label-md border border-on-surface-variant px-4 py-2">ISO 27001 (Privacy)</div>
+                    <div class="font-label-md text-label-md border border-on-surface-variant px-4 py-2">KNX CERTIFIED</div>
+                    <div class="font-label-md text-label-md border border-on-surface-variant px-4 py-2">MATTER COMPLIANT</div>
+                    <div class="font-label-md text-label-md border border-on-surface-variant px-4 py-2">HDA MEMBER</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ============================================
+         FOOTER
+         ============================================ -->
+    <footer class="w-full pt-section-gap pb-8 bg-surface-container-lowest border-t border-outline-variant/20">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-edge max-w-container-max mx-auto">
+            <!-- Footer Column 1 -->
+            <div class="col-span-1 md:col-span-2">
+                <div class="flex items-center gap-2 mb-6">
+                    <img alt="Vortex Footer Logo" class="h-8 w-auto grayscale brightness-200" src="./assets/images/logo/vortex-logo-header.png">
+                    <div class="font-headline-md text-headline-md text-secondary">VORTEX</div>
+                </div>
+                <p class="font-body-md text-body-md text-on-surface-variant max-w-sm mb-6">
+                    Redefiniendo el confort residencial a través de la inteligencia. El futuro de tu hogar empieza hoy con una conexión perfecta.
+                </p>
+                <div class="flex gap-4">
+                    <a class="text-on-surface-variant hover:text-secondary transition-colors" href="#"><span class="material-symbols-outlined">public</span></a>
+                    <a class="text-on-surface-variant hover:text-secondary transition-colors" href="#"><span class="material-symbols-outlined">mail</span></a>
+                    <a class="text-on-surface-variant hover:text-secondary transition-colors" href="#"><span class="material-symbols-outlined">call</span></a>
+                </div>
+            </div>
+
+            <!-- Footer Column 2 -->
+            <div>
+                <h4 class="font-label-md text-label-md text-secondary uppercase tracking-widest mb-6">Servicios</h4>
+                <ul class="space-y-4">
+                    <li><a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-transform duration-200 hover:translate-x-1 block" href="./services.html">Domótica Integral</a></li>
+                    <li><a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-transform duration-200 hover:translate-x-1 block" href="./services.html">Seguridad Inteligente</a></li>
+                    <li><a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-transform duration-200 hover:translate-x-1 block" href="./services.html">Audio & Video</a></li>
+                    <li><a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-transform duration-200 hover:translate-x-1 block" href="./services.html">Eficiencia Energética</a></li>
+                </ul>
+            </div>
+
+            <!-- Footer Column 3 -->
+            <div>
+                <h4 class="font-label-md text-label-md text-secondary uppercase tracking-widest mb-6">Enlaces</h4>
+                <div class="font-body-md text-body-md text-on-surface-variant mb-4">
+                    <div class="mb-2">Instagram: @vortex</div>
+                    <div class="mb-2">Facebook: Vortex Hogar</div>
+                    <div>Correo: info@vortex.com</div>
+                </div>
+                <a class="inline-flex items-center gap-2 text-secondary font-label-md group" href="./contact.html">
+                    Agendar Cita 
+                    <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+                </a>
+            </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="mt-section-gap pt-8 border-t border-outline-variant/10 text-center px-margin-edge">
+            <p class="font-body-md text-body-md text-on-surface-variant/60 italic">© 2024 Vortex Home Solutions. Innovación para la vida privada. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- ============================================
+         SCRIPTS
+         ============================================ -->
+    <script src="./assets/js/tailwind-config.js"></script>
+
+</body>
+</html>

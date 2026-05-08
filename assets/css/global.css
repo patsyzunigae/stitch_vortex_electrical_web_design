@@ -1,0 +1,215 @@
+/* =====================================================
+   VORTEX ELECTRICAL - Global Styles
+   Estilos comunes compartidos por todas las páginas
+   ===================================================== */
+
+/* Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #08132a;
+    color: #d9e2ff;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-family: 'Inter', sans-serif;
+    overflow-x: hidden;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Typography */
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Space Grotesk', sans-serif;
+    color: #d9e2ff;
+}
+
+p {
+    font-family: 'Inter', sans-serif;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    transition: color 0.3s ease, opacity 0.3s ease;
+}
+
+/* Glass Panel Effect */
+.glass-panel {
+    background: rgba(17, 34, 64, 0.7);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(35, 53, 84, 0.5);
+}
+
+/* Energy Glow Effects */
+.energy-glow:hover {
+    box-shadow: 0 0 25px -5px rgba(244, 140, 6, 0.3);
+    transition: box-shadow 0.3s ease;
+}
+
+.energy-glow-hover:hover {
+    box-shadow: 0 0 20px rgba(255, 140, 0, 0.2);
+    transition: box-shadow 0.3s ease;
+}
+
+/* Circuit Pattern Background */
+.circuit-pattern {
+    background-image: radial-gradient(#233554 0.5px, transparent 0.5px);
+    background-size: 24px 24px;
+}
+
+.circuit-bg {
+    background-image: radial-gradient(circle at 2px 2px, rgba(185, 199, 228, 0.05) 1px, transparent 0);
+    background-size: 40px 40px;
+}
+
+/* Gradient Text */
+.text-gradient-orange {
+    background: linear-gradient(135deg, #f48c06 0%, #ffb703 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* Scrollbar Styles */
+::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #151f37;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #44474d;
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #8f9097;
+}
+
+/* Selection Styles */
+::selection {
+    background-color: #f48c06;
+    color: #ffffff;
+}
+
+/* Animation Keyframes */
+@keyframes scan {
+    0% { top: 0%; }
+    100% { top: 100%; }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes pulse-glow {
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.5;
+    }
+}
+
+.scanline {
+    width: 100%;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, rgba(255, 140, 0, 0.3), transparent);
+    position: absolute;
+    animation: scan 4s linear infinite;
+}
+
+.fade-in-up {
+    animation: fadeInUp 0.6s ease-out;
+}
+
+.pulse-glow {
+    animation: pulse-glow 2s ease-in-out infinite;
+}
+
+/* Responsive Utilities */
+@media (max-width: 1024px) {
+    body {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 768px) {
+    body {
+        font-size: 15px;
+    }
+    
+    h1 {
+        font-size: 32px;
+    }
+    
+    h2 {
+        font-size: 28px;
+    }
+    
+    h3 {
+        font-size: 24px;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        font-size: 14px;
+    }
+    
+    h1 {
+        font-size: 24px;
+    }
+    
+    h2 {
+        font-size: 20px;
+    }
+    
+    h3 {
+        font-size: 18px;
+    }
+}
+
+/* Accessibility */
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border-width: 0;
+}
+
+/* Focus Styles for Keyboard Navigation */
+button:focus-visible,
+a:focus-visible {
+    outline: 2px solid #b9c7e4;
+    outline-offset: 2px;
+}
+
+/* Print Styles */
+@media print {
+    body {
+        background: white;
+        color: black;
+    }
+}
