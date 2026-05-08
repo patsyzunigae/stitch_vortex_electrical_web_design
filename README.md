@@ -2,7 +2,7 @@
 
 ## 🎯 Resumen de Mejoras Realizadas
 
-Se ha completado la **reorganización integral** de tu sitio web VORTEX Electrical, mejorando la estructura, mantenibilidad y control del proyecto.
+Se ha completado la **reorganización integral** de tu sitio web VORTEX Electrical, mejorando la estructura, mantenibilidad y control del proyecto
 
 ---
 
